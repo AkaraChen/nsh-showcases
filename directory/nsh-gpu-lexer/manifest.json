@@ -1,0 +1,15 @@
+{
+  "id": "nsh-gpu-lexer",
+  "name": "nsh-gpu-lexer",
+  "author": "AkaraChen",
+  "description": "An nshm: install with nsh add github:AkaraChen/nsh-gpu-lexer. A port of vercel-labs/gpu-lexer, a tiny learned syntax highlighter needing no grammar or language id, for Rust and TSX, with Editor and TextView hooks. CPU backend matches upstream bit for bit; wgpu/WebGPU optional.",
+  "category": "library",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/AkaraChen/nsh-gpu-lexer",
+  "website": null,
+  "publishedAt": "2026-12-04T00:00:00Z"
+}
