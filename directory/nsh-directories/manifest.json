@@ -1,0 +1,17 @@
+{
+  "id": "nsh-directories",
+  "name": "nsh-directories",
+  "author": "AkaraChen",
+  "description": "An nshm: install with nsh add github:AkaraChen/nsh-directories. Standard config, cache, data and user directories for Native Shell in Rust and TSX, built on the directories crate: XDG, Windows Known Folders, Apple paths, Android app dirs via JNI and the iOS sandbox.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/AkaraChen/nsh-directories",
+  "website": null,
+  "publishedAt": "2026-12-04T00:00:00Z"
+}
